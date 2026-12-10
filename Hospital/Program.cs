@@ -6,7 +6,6 @@ namespace Hospital
 {
     internal class Program
     {
-
         static void AddHospital(Hospitals hospital)
         {
             var context = new HospitalContext();
@@ -36,7 +35,6 @@ namespace Hospital
                 context.SaveChanges();
             }
         }
-
         static void PrintInfo(HospitalContext context)
         {
             foreach (var item in context.Patients)
@@ -71,26 +69,26 @@ namespace Hospital
         }
         static void Main(string[] args)
         {
-
+            Hospitals hospital = new Hospitals();
+            Patient patient = new Patient();
             var context = new HospitalContext();
             //добавяне
           
             //bolnica
-             Hospitals hospital = new Hospitals();
-            Patient patient = new Patient();
-         //   AddHospital(hospital);
+            
+            AddHospital(hospital);
             //pacient
-         //   AddPatient(patient, hospital);
+             AddPatient(patient, hospital);
             //печатане
             PrintInfo(context);
           
             //обновяване
-/*
+
             Update(patient, context);
-            PrintInfo(hospital);
+            PrintInfo(context);
             //изтриване
             Delete(patient, context);
-            PrintInfo(hospital);*/
+            PrintInfo(context);
         }
     }
 }

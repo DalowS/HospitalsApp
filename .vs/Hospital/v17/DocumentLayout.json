@@ -37,22 +37,20 @@
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "dbo.Patients [Data]",
+              "Title": "dbo.Patients.sql",
               "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Hospital/True/SqlTable/dbo.Patients.sql",
-              "ToolTip": "dbo.Patients [Data]",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Hospital/True/SqlTable/dbo.Patients.sql",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-12-10T06:52:37.404Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T06:52:37.404Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "dbo.Hospitals [Data]",
+              "Title": "dbo.Hospitals.sql",
               "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Hospital/True/SqlTable/dbo.Hospitals.sql",
-              "ToolTip": "dbo.Hospitals [Data]",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Hospital/True/SqlTable/dbo.Hospitals.sql",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-12-10T06:51:06.992Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T06:51:06.992Z"
             },
             {
               "$type": "Document",
@@ -64,8 +62,7 @@
               "RelativeToolTip": "Hospital\\Models\\Hospitals.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T06:27:36.345Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T06:27:36.345Z"
             },
             {
               "$type": "Document",
@@ -75,7 +72,7 @@
               "RelativeDocumentMoniker": "Hospital\\Program.cs",
               "ToolTip": "C:\\Users\\sabrinko.dalov\\Desktop\\HospitalsApp\\Hospital\\Program.cs",
               "RelativeToolTip": "Hospital\\Program.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAswFwAAAAiAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvyMAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T06:03:11.777Z",
               "EditorCaption": ""
@@ -90,8 +87,7 @@
               "RelativeToolTip": "Hospital\\Data\\HospitalContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T06:01:51.888Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T06:01:51.888Z"
             },
             {
               "$type": "Document",
@@ -103,8 +99,7 @@
               "RelativeToolTip": "Hospital\\Models\\Patient.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-10T05:59:23.555Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-10T05:59:23.555Z"
             }
           ]
         }
