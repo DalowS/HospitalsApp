@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sabrinko.dalov\\Desktop\\HospitalsApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5CF09BCC-87E8-4E32-8805-0C2E33DC48D6}|Hospital\\Hospital.csproj|c:\\users\\sabrinko.dalov\\desktop\\hospitalsapp\\hospital\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CF09BCC-87E8-4E32-8805-0C2E33DC48D6}|Hospital\\Hospital.csproj|solutionrelative:hospital\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CF09BCC-87E8-4E32-8805-0C2E33DC48D6}|Hospital\\Hospital.csproj|c:\\users\\sabrinko.dalov\\desktop\\hospitalsapp\\hospital\\data\\hospitalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CF09BCC-87E8-4E32-8805-0C2E33DC48D6}|Hospital\\Hospital.csproj|solutionrelative:hospital\\data\\hospitalcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CF09BCC-87E8-4E32-8805-0C2E33DC48D6}|Hospital\\Hospital.csproj|c:\\users\\sabrinko.dalov\\desktop\\hospitalsapp\\hospital\\models\\hospitals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CF09BCC-87E8-4E32-8805-0C2E33DC48D6}|Hospital\\Hospital.csproj|solutionrelative:hospital\\models\\hospitals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CF09BCC-87E8-4E32-8805-0C2E33DC48D6}|Hospital\\Hospital.csproj|c:\\users\\sabrinko.dalov\\desktop\\hospitalsapp\\hospital\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CF09BCC-87E8-4E32-8805-0C2E33DC48D6}|Hospital\\Hospital.csproj|solutionrelative:hospital\\models\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sabrinko.dalov\\Desktop\\HospitalsApp\\Hospital\\Program.cs",
+              "RelativeDocumentMoniker": "Hospital\\Program.cs",
+              "ToolTip": "C:\\Users\\sabrinko.dalov\\Desktop\\HospitalsApp\\Hospital\\Program.cs*",
+              "RelativeToolTip": "Hospital\\Program.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T06:03:11.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HospitalContext.cs",
+              "DocumentMoniker": "C:\\Users\\sabrinko.dalov\\Desktop\\HospitalsApp\\Hospital\\Data\\HospitalContext.cs",
+              "RelativeDocumentMoniker": "Hospital\\Data\\HospitalContext.cs",
+              "ToolTip": "C:\\Users\\sabrinko.dalov\\Desktop\\HospitalsApp\\Hospital\\Data\\HospitalContext.cs",
+              "RelativeToolTip": "Hospital\\Data\\HospitalContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T06:01:51.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\sabrinko.dalov\\Desktop\\HospitalsApp\\Hospital\\Models\\Patient.cs",
+              "RelativeDocumentMoniker": "Hospital\\Models\\Patient.cs",
+              "ToolTip": "C:\\Users\\sabrinko.dalov\\Desktop\\HospitalsApp\\Hospital\\Models\\Patient.cs",
+              "RelativeToolTip": "Hospital\\Models\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T05:59:23.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Hospitals.cs",
+              "DocumentMoniker": "C:\\Users\\sabrinko.dalov\\Desktop\\HospitalsApp\\Hospital\\Models\\Hospitals.cs",
+              "RelativeDocumentMoniker": "Hospital\\Models\\Hospitals.cs",
+              "ToolTip": "C:\\Users\\sabrinko.dalov\\Desktop\\HospitalsApp\\Hospital\\Models\\Hospitals.cs",
+              "RelativeToolTip": "Hospital\\Models\\Hospitals.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T05:57:45.131Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

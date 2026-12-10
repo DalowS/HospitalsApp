@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "h6UM0yysL8E=",
+  "dgSpecHash": "1/wPZZ5i7MI=",
   "success": true,
-  "projectFilePath": "C:\\Users\\sabrinko.dalov\\Desktop\\11в\\Hospital\\Hospital\\Hospital.csproj",
+  "projectFilePath": "C:\\Users\\sabrinko.dalov\\Desktop\\HospitalsApp\\Hospital\\Hospital.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\sabrinko.dalov\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\sabrinko.dalov\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

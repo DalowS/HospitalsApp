@@ -5,7 +5,7 @@
 namespace Hospital.Migrations
 {
     /// <inheritdoc />
-    public partial class InitialCreate : Migration
+    public partial class Create : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -17,8 +17,7 @@ namespace Hospital.Migrations
                     Id = table.Column<int>(type: "int", nullable: false)
                         .Annotation("SqlServer:Identity", "1, 1"),
                     Name = table.Column<string>(type: "nvarchar(50)", maxLength: 50, nullable: false),
-                    Rooms = table.Column<int>(type: "int", nullable: false),
-                    PatientId = table.Column<int>(type: "int", nullable: true)
+                    Rooms = table.Column<int>(type: "int", nullable: false)
                 },
                 constraints: table =>
                 {
@@ -33,43 +32,27 @@ namespace Hospital.Migrations
                         .Annotation("SqlServer:Identity", "1, 1"),
                     Name = table.Column<string>(type: "nvarchar(50)", maxLength: 50, nullable: false),
                     Diagnoses = table.Column<string>(type: "nvarchar(max)", nullable: false),
-                    HospitalsId = table.Column<int>(type: "int", nullable: true)
+                    HospitalId = table.Column<int>(type: "int", nullable: true)
                 },
                 constraints: table =>
                 {
                     table.PrimaryKey("PK_Patients", x => x.Id);
                     table.ForeignKey(
-                        name: "FK_Patients_Hospitals_HospitalsId",
-                        column: x => x.HospitalsId,
+                        name: "FK_Patients_Hospitals_HospitalId",
+                        column: x => x.HospitalId,
                         principalTable: "Hospitals",
                         principalColumn: "Id");
                 });
 
             migrationBuilder.CreateIndex(
-                name: "IX_Hospitals_PatientId",
-                table: "Hospitals",
-                column: "PatientId");
-
-            migrationBuilder.CreateIndex(
-                name: "IX_Patients_HospitalsId",
+                name: "IX_Patients_HospitalId",
                 table: "Patients",
-                column: "HospitalsId");
-
-            migrationBuilder.AddForeignKey(
-                name: "FK_Hospitals_Patients_PatientId",
-                table: "Hospitals",
-                column: "PatientId",
-                principalTable: "Patients",
-                principalColumn: "Id");
+                column: "HospitalId");
         }
 
         /// <inheritdoc />
         protected override void Down(MigrationBuilder migrationBuilder)
         {
-            migrationBuilder.DropForeignKey(
-                name: "FK_Hospitals_Patients_PatientId",
-                table: "Hospitals");
-
             migrationBuilder.DropTable(
                 name: "Patients");
 

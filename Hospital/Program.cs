@@ -9,13 +9,10 @@ namespace Hospital
         {
 
             var context = new HospitalContext();
-
-
-
             //добавяне
 
             //bolnica
-            /*Hospitals hospital = new Hospitals()
+           Hospitals hospital = new Hospitals()
             {
                 Name = "TestHospital",
                 Rooms = 500
@@ -23,15 +20,21 @@ namespace Hospital
             };
             context.Hospitals.Add(hospital);
            
-            context.SaveChanges();*/
-            //pacient
-          var hospitalid = context.Hospitals.Find(1);
-            Patient patient = new Patient();
-            patient.Name = "Test";
-            patient.Diagnoses = "Bolki v stomaha";
-
-            context.Patients.Add(patient);
             context.SaveChanges();
+            //pacient
+
+             var hospitalID = context.Hospitals.Find(1);
+
+
+            if (hospitalID != null) 
+            {
+                Patient patient = new Patient();
+                patient.Name = "Test";
+                patient.Diagnoses = "Bolki v stomaha";
+                patient.Hospital= hospitalID;
+                context.Patients.Add(patient);
+                context.SaveChanges();
+            }
             //печатане
 
             //обновяване

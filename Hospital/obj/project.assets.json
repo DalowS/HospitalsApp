@@ -4716,11 +4716,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\sabrinko.dalov\\Desktop\\11в\\Hospital\\Hospital\\Hospital.csproj",
+      "projectUniqueName": "C:\\Users\\sabrinko.dalov\\Desktop\\HospitalsApp\\Hospital\\Hospital.csproj",
       "projectName": "Hospital",
-      "projectPath": "C:\\Users\\sabrinko.dalov\\Desktop\\11в\\Hospital\\Hospital\\Hospital.csproj",
+      "projectPath": "C:\\Users\\sabrinko.dalov\\Desktop\\HospitalsApp\\Hospital\\Hospital.csproj",
       "packagesPath": "C:\\Users\\sabrinko.dalov\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\sabrinko.dalov\\Desktop\\11в\\Hospital\\Hospital\\obj\\",
+      "outputPath": "C:\\Users\\sabrinko.dalov\\Desktop\\HospitalsApp\\Hospital\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

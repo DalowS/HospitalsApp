@@ -15,8 +15,6 @@ namespace Hospital.Models
         [MaxLength(50)]
         public string Name { get; set; }
         public int Rooms { get; set; }
-
-        public Patient? Patient { get; set; }
         public List<Patient> Patients { get; set; } = new();
     }
 }

@@ -15,7 +15,7 @@ namespace Hospital.Models
         [MaxLength(50)]
         public string Name { get; set; }
         public string Diagnoses { get; set; }
-      
-      
+        public Hospitals? Hospital { get; set; }
+
     }
 }
